@@ -2,4 +2,5 @@ User-agent: *
 Allow: /
 
 Sitemap: https://hongdae-fullsalon-note.banpo-massage-review.xyz/sitemap.xml
+
 Sitemap: https://hongdae-fullsalon-note.banpo-massage-review.xyz/sitemap-pages.xml
